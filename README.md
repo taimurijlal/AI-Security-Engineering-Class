@@ -21,6 +21,15 @@ All company names, projects, people and data are fictional.
 
 Module 4 runs six scripted demonstrations: a legitimate workflow, **excessive agency**, **action hijacking** (indirect prompt injection), **memory poisoning**, **goal manipulation** (scope expansion) and **runaway execution**. It closes with an exercise on **logging agentic actions**. Unlike Modules 1–3 it has no single planted bug to fix. Instead, a **Secured / Vulnerable** agent-mode switch lets you compare both behaviours side by side.
 
+## Threat modeling labs
+
+Two browser-based labs that need no installation or code. Download a file and open it in your browser; see [threat-modeling/README.md](threat-modeling/README.md) for instructions.
+
+| Lab | What you do | File |
+|---|---|---|
+| **Lab 1. Attack Surface Assessment** | Map the architecture, assets, entry points, trust boundaries and attack paths of the initial AI assistant. | [GlobalTech_Lab1_Attack_Surface.html](threat-modeling/GlobalTech_Lab1_Attack_Surface.html) |
+| **Lab 2. MAESTRO Threat Modeling** | Threat model the agentic version across all seven MAESTRO layers and brief the CISO. | [GlobalTech_Lab2_MAESTRO.html](threat-modeling/GlobalTech_Lab2_MAESTRO.html) |
+
 ## What using the app looks like
 
 1. Pick a **module** and a **demo identity** in the sidebar. Modules 1–2 use an employee (Alice) and an executive (Sarah). Modules 3–4 use two employees (Alice and Bob), an HR user (Helen) and an Admin.
@@ -45,6 +54,7 @@ app/
     module4_agent/       a LangGraph agent with approval, memory and budget controls
 data/                    seed data: RAG documents, MCP employees/salaries/tickets
 labs/                    student lab handouts, one per module
+threat-modeling/         browser-based threat modeling labs (HTML)
 notes/                   course notes, one Markdown file per module
 instructor/              solutions (attempt the labs first)
 tests/                   deterministic security tests, one folder per module
